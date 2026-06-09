@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mahoai Agricultural Training Academy | Empowering Communities</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hero-bg {
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+                  url('https://picsum.photos/id/1077/2000/1200') center/cover no-repeat;
+    }
+    .card-hover:hover { transform: translateY(-10px); box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- NAV -->
+  <nav class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 bg-green-700 rounded-2xl flex items-center justify-center text-white text-2xl font-bold">🌾</div>
+        <div class="font-bold text-2xl tracking-tight">Mahoai Agricultural Training Academy</div>
+      </div>
+      <div class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#home" class="hover:text-green-600 transition">Home</a>
+        <a href="#about" class="hover:text-green-600 transition">About Us</a>
+        <a href="#services" class="hover:text-green-600 transition">Services</a>
+        <a href="#values" class="hover:text-green-600 transition">Our Values</a>
+        <a href="#contact" class="hover:text-green-600 transition">Contact</a>
+      </div>
+      <a href="#contact"
+         class="bg-green-700 hover:bg-green-600 text-white px-6 py-3 rounded-full font-semibold transition">
+        Get In Touch
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero-bg text-white py-32 md:py-48">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+        Empowering Communities<br>Through Agricultural Excellence
+      </h1>
+      <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-10">
+        Skills Development • Training • Recruitment • Community Empowerment
+      </p>
+      <a href="#contact"
+         class="inline-block bg-white text-green-700 hover:bg-green-50 px-10 py-4 rounded-full text-lg font-semibold transition">
+        Start Your Journey Today
+      </a>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">About Us</h2>
+     
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <p class="text-lg leading-relaxed">
+          Mahoai Agricultural Training Academy is a registered and accredited training and recruitment organisation based in Pretoria.
+          We provide high-quality skills development programmes, recruitment services, and community empowerment initiatives throughout South Africa.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10 max-w-4xl mx-auto">
+        <div class="bg-green-50 border border-green-100 p-10 rounded-3xl">
+          <h3 class="text-2xl font-semibold mb-4 flex items-center gap-3">
+            <span class="text-4xl">🌟</span> Our Vision
+          </h3>
+          <p class="text-gray-700">
+            To be the leading skills development and recruitment organisation in South Africa.
+          </p>
+        </div>
+        <div class="bg-green-50 border border-green-100 p-10 rounded-3xl">
+          <h3 class="text-2xl font-semibold mb-4 flex items-center gap-3">
+            <span class="text-4xl">🎯</span> Our Mission
+          </h3>
+          <p class="text-gray-700">
+            To inspire lifelong learning and create meaningful employment opportunities.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Our Services</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+       
+        <div class="bg-white p-8 rounded-3xl card-hover transition">
+          <div class="text-5xl mb-6">📚</div>
+          <h3 class="text-2xl font-semibold mb-3">Training</h3>
+          <p class="text-gray-600">Contact, Online, Hybrid and Distance Learning programmes tailored for the agricultural sector.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl card-hover transition">
+          <div class="text-5xl mb-6">👥</div>
+          <h3 class="text-2xl font-semibold mb-3">Recruitment</h3>
+          <p class="text-gray-600">Connecting skilled candidates with employers across South Africa.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl card-hover transition">
+          <div class="text-5xl mb-6">🏢</div>
+          <h3 class="text-2xl font-semibold mb-3">SMME Development</h3>
+          <p class="text-gray-600">Supporting communities, cooperatives and small businesses.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl card-hover transition">
+          <div class="text-5xl mb-6">📋</div>
+          <h3 class="text-2xl font-semibold mb-3">Project Management</h3>
+          <p class="text-gray-600">Learnerships, skills programmes and full project implementation.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl card-hover transition">
+          <div class="text-5xl mb-6">✅</div>
+          <h3 class="text-2xl font-semibold mb-3">SETA Accreditation</h3>
+          <p class="text-gray-600">Accreditation support and compliance assistance.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl card-hover transition">
+          <div class="text-5xl mb-6">🚀</div>
+          <h3 class="text-2xl font-semibold mb-3">Graduate Placement</h3>
+          <p class="text-gray-600">Internships and career placement opportunities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE VALUES -->
+  <section id="values" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Our Core Values</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="text-center bg-green-50 py-10 px-6 rounded-3xl">
+          <span class="block text-5xl mb-4">⭐</span>
+          <span class="font-semibold text-lg">Service Excellence</span>
+        </div>
+        <div class="text-center bg-green-50 py-10 px-6 rounded-3xl">
+          <span class="block text-5xl mb-4">🤝</span>
+          <span class="font-semibold text-lg">Integrity</span>
+        </div>
+        <div class="text-center bg-green-50 py-10 px-6 rounded-3xl">
+          <span class="block text-5xl mb-4">👔</span>
+          <span class="font-semibold text-lg">Professionalism</span>
+        </div>
+        <div class="text-center bg-green-50 py-10 px-6 rounded-3xl">
+          <span class="block text-5xl mb-4">😊</span>
+          <span class="font-semibold text-lg">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-green-900 text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Contact Us</h2>
+      <div class="grid md:grid-cols-2 gap-12">
+        <!-- Form -->
+        <div>
+          <form class="space-y-6">
+            <input type="text" placeholder="Your Full Name" class="w-full p-4 rounded-2xl bg-white/10 border border-white/30 placeholder:text-white/70 focus:outline-none focus:border-green-400"/>
+            <input type="email" placeholder="Email Address" class="w-full p-4 rounded-2xl bg-white/10 border border-white/30 placeholder:text-white/70 focus:outline-none focus:border-green-400"/>
+            <input type="tel" placeholder="Phone Number" class="w-full p-4 rounded-2xl bg-white/10 border border-white/30 placeholder:text-white/70 focus:outline-none focus:border-green-400"/>
+            <textarea placeholder="Tell us how we can help you..." rows="5" class="w-full p-4 rounded-2xl bg-white/10 border border-white/30 placeholder:text-white/70 focus:outline-none focus:border-green-400"></textarea>
+            <button type="submit" class="w-full bg-green-600 hover:bg-green-500 py-4 rounded-2xl font-semibold text-lg transition">
+              Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="space-y-8">
+          <div>
+            <h3 class="text-2xl font-semibold mb-6">Get In Touch</h3>
+            <div class="space-y-5">
+              <p><strong>Managing Director:</strong> Annah Mahoai</p>
+              <p><strong>Phone:</strong> (012) 770 2075</p>
+              <p><strong>Cell:</strong> 073 726 1432</p>
+              <p><strong>Email:</strong> <a href="mailto:mahoaiagric@gmail.com" class="underline hover:text-green-400">mahoaiagric@gmail.com</a></p>
+              <p><strong>Address:</strong> 113 Vos Street, Sunnyside, Pretoria, 0002</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-white py-10 text-center">
+    <p>© 2026 Mahoai Agricultural Training Academy | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
